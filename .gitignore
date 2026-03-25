@@ -1,0 +1,14 @@
+# Python virtual environment
+venv/
+env/
+
+# Python bytecode
+__pycache__/
+*.pyc
+
+# Network capture logs (Don't upload PCAP files or raw logs)
+*.pcap
+*.log
+
+# Mac system files
+.DS_Store
